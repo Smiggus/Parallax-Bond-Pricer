@@ -1,5 +1,7 @@
 # Parallax Bond Pricer
 
+> My solo pilot for our IE Machine Learning II group project, built while I was proposing it. The group version lives in [IE-MBDS-Group-2/2.7-ML](https://github.com/IE-MBDS-Group-2/2.7-ML).
+
 Machine-learning fair-value model for US corporate bonds. Predicts credit spreads from bond terms, trading activity,
 issuer equity and balance-sheet data, and market conditions, benchmarked against dealer-style matrix pricing on TRACE
 data.
